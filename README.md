@@ -1,16 +1,21 @@
-# flutter_notes
+# Flutter Praxis Test App
 
-A new Flutter project.
+**Flutter Praxis Test App** es una aplicación Flutter desarrollada como prueba técnica.
+Permite crear, visualizar, completar y eliminar tareas de manera sencilla e intuitiva.
+Cada tarea incluye una descripción y un estado (pendiente o completada).
 
-## Getting Started
+## Comenzando
 
-This project is a starting point for a Flutter application.
+### Pre-requisitos
+- Flutter 3.24.0
+- Dart 3.5.0
 
-A few resources to get you started if this is your first Flutter project:
+### Instalación
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Seguir las instrucciones del siguiente link: [Proceso de instalación](https://flutter.dev/docs/get-started/install)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Para obtener las útlimas dependencias
+
+```shell
+flutter pub get
+```
